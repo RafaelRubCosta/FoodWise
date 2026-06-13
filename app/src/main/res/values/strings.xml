@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">FoodWise</string>
+    <string name="label_nome">Nome</string>
+    <string name="label_qtd">QTD</string>
+    <string name="label_validade">Validade</string>
+    <string name="btn_editar">Editar</string>
+    <string name="btn_remover">Remover</string>
+    <string name="btn_options">Opções</string>
+    <string name="section_valid">Em validade</string>
+    <string name="section_expired">Vencido</string>
+    <string name="btn_add">Adicionar</string>
+    <string name="hint_food_name">Nome do alimento</string>
+    <string name="hint_food_quantity">Quantidade</string>
+    <string name="hint_food_expiration">Validade: dd/MM/yyyy</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="food_valid">#FF00bf63</color>
+    <color name="food_expired">#C62828</color>
+    <color name="food_valid_bg">#E8F5E9</color>
+    <color name="food_expired_bg">#FFEBEE</color>
+</resources>
