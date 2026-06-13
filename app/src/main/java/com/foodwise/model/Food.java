@@ -1,10 +1,18 @@
 package com.foodwise.model;
 
+// Modelo que representa um alimento cadastrado.
 public class Food {
 
+    // Identificador único do registro.
     private int id;
+
+    // Nome do alimento.
     private String nome;
+
+    // Quantidade armazenada.
     private int quantidade;
+
+    // Data de validade do alimento.
     private String validade;
 
     public Food(String nome, int quantidade, String validade){

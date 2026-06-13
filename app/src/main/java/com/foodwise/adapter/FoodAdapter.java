@@ -23,6 +23,7 @@ import java.util.Locale;
 import java.util.concurrent.TimeUnit;
 import java.util.Calendar;
 
+// Adapter responsável por exibir os alimentos na RecyclerView.
 public class FoodAdapter extends RecyclerView.Adapter<FoodAdapter.FoodViewHolder> {
     private List<Food> foodList;
     private OnFoodActionListener listener;
@@ -52,6 +53,7 @@ public class FoodAdapter extends RecyclerView.Adapter<FoodAdapter.FoodViewHolder
         return new FoodViewHolder(view);
     }
 
+    // Preenche os dados do item e aplica estilos conforme o status do alimento.
     @Override
     public void onBindViewHolder(@NonNull FoodViewHolder holder, int position) {
 
@@ -155,6 +157,7 @@ public class FoodAdapter extends RecyclerView.Adapter<FoodAdapter.FoodViewHolder
         Button btnEdit;
         Button btnRemove;
 
+        // ViewHolder responsável por armazenar as referências dos componentes visuais.
         public FoodViewHolder(@NonNull View itemView) {
             super(itemView);
 

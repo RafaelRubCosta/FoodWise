@@ -8,6 +8,8 @@ import com.foodwise.model.Food;
 import android.database.Cursor;
 import java.util.ArrayList;
 import java.util.List;
+
+// Classe responsável pelo gerenciamento do banco de dados SQLite.
 public class DatabaseHelper extends SQLiteOpenHelper {
 
     private static final String DATABASE_NAME = "foodwise.db";
@@ -42,6 +44,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
         db.execSQL("DROP TABLE IF EXISTS " + TABLE_FOODS);
         onCreate(db);
     }
+
+    // Insere um novo alimento no banco de dados.
     public long insertFood(Food food) {
         SQLiteDatabase db = this.getWritableDatabase();
 
@@ -56,6 +60,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
         return result;
     }
+
+    // Retorna todos os alimentos cadastrados.
     public List<Food> getAllFoods() {
         List<Food> foodList = new ArrayList<>();
 
@@ -89,6 +95,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
         return foodList;
     }
+
+    // Atualiza os dados de um alimento existente.
     public int updateFood(Food food) {
         SQLiteDatabase db = this.getWritableDatabase();
 
@@ -108,6 +116,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
         return result;
     }
+
+    // Remove um alimento do banco de dados.
     public int deleteFood(int id) {
         SQLiteDatabase db = this.getWritableDatabase();
 

@@ -16,6 +16,7 @@ import java.util.Locale;
 
 public class AlarmScheduler {
 
+    // Agenda as notificações relacionadas à validade do alimento.
     public static void scheduleFoodAlarm(Context context, Food food) {
         try {
             int notifyDays = PreferenceManager.getNotifyDays(context);
@@ -41,6 +42,8 @@ public class AlarmScheduler {
             e.printStackTrace();
         }
     }
+
+    // Cria alarmes diários dentro do período configurado pelo usuário.
     private static void scheduleDailyAlarms(
             Context context,
             Food food,
@@ -100,6 +103,8 @@ public class AlarmScheduler {
             alarmCalendar.add(Calendar.DAY_OF_MONTH, 1);
         }
     }
+
+    // Gera um identificador único para cada alarme.
     private static int generateRequestCode(
             int foodId,
             int year,
@@ -134,6 +139,8 @@ public class AlarmScheduler {
             e.printStackTrace();
         }
     }
+
+    // Cancela alarmes previamente agendados para o alimento.
     private static void cancelDailyAlarms(
             Context context,
             Food food,

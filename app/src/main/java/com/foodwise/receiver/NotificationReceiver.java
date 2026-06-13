@@ -8,6 +8,7 @@ import com.foodwise.notification.NotificationHelper;
 
 public class NotificationReceiver extends BroadcastReceiver {
 
+    // Recebe o disparo do alarme e exibe a notificação ao usuário.
     @Override
     public void onReceive(Context context, Intent intent) {
 

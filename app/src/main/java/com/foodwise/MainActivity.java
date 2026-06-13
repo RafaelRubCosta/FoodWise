@@ -78,6 +78,7 @@ public class MainActivity extends AppCompatActivity {
     private static final int REQUEST_NOTIFICATION_PERMISSION = 100;
     private TextView tvExpiredWarning;
 
+    // Inicializa os componentes da interface e configura os eventos da tela principal.
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -154,6 +155,7 @@ public class MainActivity extends AppCompatActivity {
         rvExpiredFoods.setAdapter(expiredAdapter);
     }
 
+    // Carrega os alimentos cadastrados e separa entre válidos e vencidos.
     private void loadFoods() {
         validFoods.clear();
         expiredFoods.clear();
@@ -175,6 +177,8 @@ public class MainActivity extends AppCompatActivity {
         tvEmptyValid.setVisibility(validFoods.isEmpty() ? View.VISIBLE : View.GONE);
         tvEmptyExpired.setVisibility(expiredFoods.isEmpty() ? View.VISIBLE : View.GONE);
     }
+
+    // Verifica se a data de validade já foi ultrapassada.
     private boolean isExpired(String validade) {
 
         try {
@@ -206,6 +210,7 @@ public class MainActivity extends AppCompatActivity {
             return false;
         }
     }
+    // Exibe o formulário para cadastro de um novo alimento.
     private void showAddFoodDialog() {
         LayoutInflater inflater = getLayoutInflater();
         View view = inflater.inflate(R.layout.dialog_add_food, null);
@@ -306,6 +311,7 @@ public class MainActivity extends AppCompatActivity {
 
         dialog.show();
     }
+    // Exibe o formulário para edição de um alimento existente.
     private void showEditFoodDialog(Food food) {
         LayoutInflater inflater = getLayoutInflater();
         View view = inflater.inflate(R.layout.dialog_add_food, null);
@@ -618,6 +624,8 @@ public class MainActivity extends AppCompatActivity {
             return Long.MAX_VALUE;
         }
     }
+
+    // Atualiza o aviso visual indicando a quantidade de alimentos vencidos.
     private void updateExpiredWarning() {
 
         int expiredCount = expiredFoods.size();

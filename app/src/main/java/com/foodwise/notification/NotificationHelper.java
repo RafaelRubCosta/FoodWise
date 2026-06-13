@@ -13,6 +13,7 @@ public class NotificationHelper {
 
     public static final String CHANNEL_ID = "foodwise_channel";
 
+    // Cria o canal de notificações exigido pelo Android 8.0+.
     public static void createNotificationChannel(Context context) {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             NotificationChannel channel = new NotificationChannel(
@@ -32,6 +33,7 @@ public class NotificationHelper {
         }
     }
 
+    // Exibe uma notificação na barra do sistema.
     public static void showNotification(Context context, String title, String message) {
         NotificationCompat.Builder builder =
                 new NotificationCompat.Builder(context, CHANNEL_ID)
